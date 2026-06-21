@@ -1,0 +1,6 @@
+{
+  "name": "汽车转向灯音效可视化调谐器",
+  "description": "一个高精度的交互式音频调谐前端，支持汽车转向灯提示音（嘀嗒声）的频率、长度、ADSR包络及音色参数调节，具备实时预览、动态波形可视化与标准WAV音频文件导出功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
